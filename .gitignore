@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+.DS_Store
+__MACOSX/
+*.uf2
+.env
